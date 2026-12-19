@@ -1,3 +1,14 @@
+/* NOTE (read first).
+ * The naive halting indices (k_max) printed by this program are the ones
+ * used in the paper (Tables 2 and 3, Corollary 2.1).
+ * The "dynamic" parts of this program implement a VARIANT of Phase 3 that
+ * adds delta * a_k per jump (a quadrature reading). That is NOT Algorithm 3
+ * of the paper, which adds only the single term a_k at each visited index.
+ * The dynamic-algorithm columns of Tables 3 and 4 (halting index K) are
+ * produced by algorithm3.c; use that file to check them.
+ * 說明:本檔的 naive 欄位用於論文;「dynamic」部分是另一種讀法(每次跳躍加 delta*a_k),
+ * 不是論文的 Algorithm 3。論文 Table 3/4 的 K 請用 algorithm3.c 驗證。
+ */
 /* =====================================================================
  * reproduce.c
  *
